@@ -1,0 +1,17 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14
+djangorestframework-simplejwt>=5.3
+django-cors-headers>=4.3
+django-filter>=23.5
+django-redis>=5.4
+django-celery-results>=2.5
+celery>=5.3
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+gunicorn>=21.2
+Pillow>=10.0
+PyPDF2>=3.0
+cryptography>=41.0
+requests>=2.31
+google-auth>=2.23
+stripe>=7.0
